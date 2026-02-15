@@ -1,0 +1,64 @@
+.one{
+    background-color: lightgrey;
+    border-radius: 20px;
+    width: max-content;
+    padding: 40px;
+    display: flex  ;
+    transform: translateX(100%);
+}
+input{
+    margin: 10px;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+}
+select{
+    margin: 10px;
+    padding: 10px;
+    border-radius: 10px;
+    border: gray solid 1px;
+}
+button{
+    margin: 10px;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    background-color: black;
+    color: white;
+    align-items: center;
+    text-align: center;
+}
+button:hover{
+    background-color: white;
+    color: black;
+    transition: 0.4s;
+}
+
+.numbers{
+  padding-left: 5%;
+  width: 99%;
+  height: 250px;
+  display: flex;
+  justify-content: center;
+  gap: 80px;
+  text-align: center;
+  background-color: #fab700;
+  margin-top: 100px;
+  margin-left: -10px;
+}
+.numbers p{
+  
+    font-size: 43px;
+    text-align: left;
+    font-weight: 600;
+    color: black;
+}
+.numbers p span{
+    display: block;
+    font-size: 15px;
+    font-weight: 400;}
+.numbers{
+    display: flex;
+    justify-content: left;
+    align-items: center;
+}
